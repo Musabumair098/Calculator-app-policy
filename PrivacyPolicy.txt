@@ -1,0 +1,156 @@
+# Privacy Policy for Calculator App
+
+**Effective Date:** November 10, 2025  
+**Last Updated:** November 10, 2025  
+
+---
+
+## 1. Introduction
+
+Welcome to **Calculator App** (“we”, “our”, “us”).  
+This Privacy Policy describes how we handle and protect your information when you use our mobile application (“App”) available on Google Play Store.  
+
+By using the Calculator App, you agree to the terms outlined in this Privacy Policy.  
+
+---
+
+## 2. Information We Collect
+
+We respect your privacy and are committed to protecting it.  
+The **Calculator App does not collect, store, or share any personal or sensitive user data.**
+
+Specifically:  
+- We do **not** collect names, email addresses, or contact information.  
+- We do **not** collect location or device identifiers.  
+- We do **not** collect usage analytics or behavior tracking data.  
+
+All calculations and user interactions remain **local on your device**.  
+
+---
+
+## 3. Permissions Used
+
+Our app may request minimal permissions required for functionality, such as:
+
+- **Vibration Permission** – used only to provide haptic feedback when pressing buttons (optional).  
+- **Storage Permission (if applicable)** – used only to save or retrieve locally stored calculations; no data is uploaded or shared externally.  
+
+We do not transmit, store, or share any information obtained through these permissions.  
+
+---
+
+## 4. Use of Third-Party Services
+
+Currently, the Calculator App does **not** use any third-party services such as analytics tools, advertising networks, or social media integrations.  
+If any third-party service is added in future updates, we will update this Privacy Policy and notify users accordingly.  
+
+---
+
+## 5. Data Security
+
+Even though we do not collect user data, we maintain high standards of security and ensure that:  
+- The app operates in a **sandboxed environment** on your device.  
+- Any temporary data is processed **only within your device memory**.  
+- No personal data leaves your device at any time.  
+
+---
+
+## 6. Children’s Privacy
+
+Our app is designed for general use and is suitable for users of all age groups.  
+We do not knowingly collect data from children under 13 years of age.  
+
+---
+
+## 7. Changes to This Policy
+
+We may occasionally update this Privacy Policy to reflect improvements or regulatory requirements.  
+When changes occur, we will update the “Last Updated” date at the top of this page.  
+
+---
+
+## 8. Contact Us
+
+If you have any questions or concerns about this Privacy Policy or our app’s practices, please contact us at:  
+
+📧 **Email:** # Privacy Policy for Calculator App
+
+**Effective Date:** November 10, 2025  
+**Last Updated:** November 10, 2025  
+
+---
+
+## 1. Introduction
+
+Welcome to **Calculator App** (“we”, “our”, “us”).  
+This Privacy Policy describes how we handle and protect your information when you use our mobile application (“App”) available on Google Play Store.  
+
+By using the Calculator App, you agree to the terms outlined in this Privacy Policy.  
+
+---
+
+## 2. Information We Collect
+
+We respect your privacy and are committed to protecting it.  
+The **Calculator App does not collect, store, or share any personal or sensitive user data.**
+
+Specifically:  
+- We do **not** collect names, email addresses, or contact information.  
+- We do **not** collect location or device identifiers.  
+- We do **not** collect usage analytics or behavior tracking data.  
+
+All calculations and user interactions remain **local on your device**.  
+
+---
+
+## 3. Permissions Used
+
+Our app may request minimal permissions required for functionality, such as:
+
+- **Vibration Permission** – used only to provide haptic feedback when pressing buttons (optional).  
+- **Storage Permission (if applicable)** – used only to save or retrieve locally stored calculations; no data is uploaded or shared externally.  
+
+We do not transmit, store, or share any information obtained through these permissions.  
+
+---
+
+## 4. Use of Third-Party Services
+
+Currently, the Calculator App does **not** use any third-party services such as analytics tools, advertising networks, or social media integrations.  
+If any third-party service is added in future updates, we will update this Privacy Policy and notify users accordingly.  
+
+---
+
+## 5. Data Security
+
+Even though we do not collect user data, we maintain high standards of security and ensure that:  
+- The app operates in a **sandboxed environment** on your device.  
+- Any temporary data is processed **only within your device memory**.  
+- No personal data leaves your device at any time.  
+
+---
+
+## 6. Children’s Privacy
+
+Our app is designed for general use and is suitable for users of all age groups.  
+We do not knowingly collect data from children under 13 years of age.  
+
+---
+
+## 7. Changes to This Policy
+
+We may occasionally update this Privacy Policy to reflect improvements or regulatory requirements.  
+When changes occur, we will update the “Last Updated” date at the top of this page.  
+
+---
+
+## 8. Contact Us
+
+If you have any questions or concerns about this Privacy Policy or our app’s practices, please contact us at:  
+
+ **Email:** mirfan6356@gmail.com 
+ **Developer:** Irfan Dev Studio  
+ **Location:** Pakistan  
+
+ **Developer:** Irfan Dev Studio  
+ **Location:** Pakistan  
